@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manik123956/Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Manik123956/Leetcode/tree/master/0036-valid-sudoku) |
 | [0217-contains-duplicate](https://github.com/Manik123956/Leetcode/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/Manik123956/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Manik123956/Leetcode/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/Manik123956/Leetcode/tree/master/0062-unique-paths) |
 | [3099-harshad-number](https://github.com/Manik123956/Leetcode/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
@@ -103,6 +105,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
 | [0678-valid-parenthesis-string](https://github.com/Manik123956/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/Manik123956/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manik123956/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
