@@ -63,6 +63,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Manik123956/Leetcode/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/Manik123956/Leetcode/tree/master/0875-koko-eating-bananas) |
 ## Stack
 |  |
@@ -154,4 +155,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Manik123956/Leetcode/tree/master/1143-longest-common-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Manik123956/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
