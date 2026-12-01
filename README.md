@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Manik123956/Leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Manik123956/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Manik123956/Leetcode/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Manik123956/Leetcode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Manik123956/Leetcode/tree/master/0042-trapping-rain-water) |
@@ -45,6 +46,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Manik123956/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Manik123956/Leetcode/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/Manik123956/Leetcode/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/Manik123956/Leetcode/tree/master/0217-contains-duplicate) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -57,6 +59,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Manik123956/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Manik123956/Leetcode/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/Manik123956/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Manik123956/Leetcode/tree/master/0061-rotate-list) |
 ## Binary Search
