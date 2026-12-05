@@ -1,0 +1,21 @@
+class Solution {
+public:
+    int pivotIndex(vector<int>& nums) {
+        int sum  = 0;
+        int leftSum = 0;
+
+        for(int i = 0; i < nums.size(); i++){
+            sum += nums[i];
+        }
+
+        for(int i = 0; i < nums.size(); i++){
+            if(sum - nums[i] - leftSum == leftSum){
+                return i;
+            }
+            else{
+                leftSum += nums[i];
+            }
+        }
+        return -1;
+    }
+};
