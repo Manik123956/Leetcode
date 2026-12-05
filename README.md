@@ -21,6 +21,7 @@
 | [0322-coin-change](https://github.com/Manik123956/Leetcode/tree/master/0322-coin-change) |
 | [0496-next-greater-element-i](https://github.com/Manik123956/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Manik123956/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Manik123956/Leetcode/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/Manik123956/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Manik123956/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -145,6 +146,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Manik123956/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Manik123956/Leetcode/tree/master/0724-find-pivot-index) |
 ## Breadth-First Search
 |  |
 | ------- |
