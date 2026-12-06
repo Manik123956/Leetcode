@@ -14,6 +14,7 @@
 | [0051-n-queens](https://github.com/Manik123956/Leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Manik123956/Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Manik123956/Leetcode/tree/master/0056-merge-intervals) |
+| [0074-search-a-2d-matrix](https://github.com/Manik123956/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Manik123956/Leetcode/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/Manik123956/Leetcode/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Manik123956/Leetcode/tree/master/0216-combination-sum-iii) |
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Manik123956/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Manik123956/Leetcode/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Manik123956/Leetcode/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/Manik123956/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -102,6 +104,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/Manik123956/Leetcode/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/Manik123956/Leetcode/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/Manik123956/Leetcode/tree/master/0074-search-a-2d-matrix) |
 ## Simulation
 |  |
 | ------- |
