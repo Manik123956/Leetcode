@@ -87,6 +87,7 @@
 | [0283-move-zeroes](https://github.com/Manik123956/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Manik123956/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Manik123956/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Manik123956/Leetcode/tree/master/0392-is-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Manik123956/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
@@ -149,6 +150,7 @@
 | [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/Manik123956/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Manik123956/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Manik123956/Leetcode/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Manik123956/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/Manik123956/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manik123956/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -159,6 +161,7 @@
 | [0062-unique-paths](https://github.com/Manik123956/Leetcode/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/Manik123956/Leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Manik123956/Leetcode/tree/master/0322-coin-change) |
+| [0392-is-subsequence](https://github.com/Manik123956/Leetcode/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Manik123956/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/Manik123956/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Greedy
