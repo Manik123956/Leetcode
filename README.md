@@ -21,6 +21,7 @@
 | [0198-house-robber](https://github.com/Manik123956/Leetcode/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Manik123956/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Manik123956/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Manik123956/Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Manik123956/Leetcode/tree/master/0322-coin-change) |
 | [0496-next-greater-element-i](https://github.com/Manik123956/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -45,6 +46,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Manik123956/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Manik123956/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Manik123956/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Manik123956/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Manik123956/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -56,6 +58,7 @@
 | [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/Manik123956/Leetcode/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/Manik123956/Leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 | [3099-harshad-number](https://github.com/Manik123956/Leetcode/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manik123956/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -67,6 +70,7 @@
 | [0018-4sum](https://github.com/Manik123956/Leetcode/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Manik123956/Leetcode/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/Manik123956/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 | [0611-valid-triangle-number](https://github.com/Manik123956/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -107,6 +111,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Manik123956/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/Manik123956/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manik123956/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Manik123956/Leetcode/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/Manik123956/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0875-koko-eating-bananas](https://github.com/Manik123956/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -222,4 +227,8 @@
 | [0141-linked-list-cycle](https://github.com/Manik123956/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manik123956/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Manik123956/Leetcode/tree/master/0202-happy-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
