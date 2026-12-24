@@ -167,6 +167,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/Manik123956/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Manik123956/Leetcode/tree/master/0013-roman-to-integer) |
+| [0038-count-and-say](https://github.com/Manik123956/Leetcode/tree/master/0038-count-and-say) |
 | [0344-reverse-string](https://github.com/Manik123956/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Manik123956/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Manik123956/Leetcode/tree/master/0392-is-subsequence) |
