@@ -61,6 +61,7 @@
 | [0062-unique-paths](https://github.com/Manik123956/Leetcode/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/Manik123956/Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Manik123956/Leetcode/tree/master/0319-bulb-switcher) |
 | [3099-harshad-number](https://github.com/Manik123956/Leetcode/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manik123956/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -234,4 +235,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Manik123956/Leetcode/tree/master/0268-missing-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Manik123956/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
