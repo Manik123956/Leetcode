@@ -36,6 +36,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manik123956/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [0496-next-greater-element-i](https://github.com/Manik123956/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Manik123956/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -77,6 +79,7 @@
 | [0611-valid-triangle-number](https://github.com/Manik123956/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -154,6 +157,7 @@
 | [0054-spiral-matrix](https://github.com/Manik123956/Leetcode/tree/master/0054-spiral-matrix) |
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Algorithm X
 |  |
 | ------- |
