@@ -67,6 +67,7 @@
 | [3099-harshad-number](https://github.com/Manik123956/Leetcode/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manik123956/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Manik123956/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -158,6 +159,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Manik123956/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Algorithm X
 |  |
 | ------- |
@@ -179,6 +181,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Manik123956/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/Manik123956/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manik123956/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3894-traffic-signal-color](https://github.com/Manik123956/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
