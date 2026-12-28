@@ -33,6 +33,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Manik123956/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Manik123956/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Manik123956/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [2293-min-max-game](https://github.com/Manik123956/Leetcode/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manik123956/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manik123956/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Manik123956/Leetcode/tree/master/0054-spiral-matrix) |
+| [2293-min-max-game](https://github.com/Manik123956/Leetcode/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/Manik123956/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Manik123956/Leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Manik123956/Leetcode/tree/master/3842-toggle-light-bulbs) |
